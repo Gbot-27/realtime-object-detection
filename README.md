@@ -10,3 +10,9 @@ It detects objects like people, phones and bottles live using my laptop camera.
 4. Press `q` to quit.
 
 ## Demo
+
+
+
+https://github.com/user-attachments/assets/5130b213-8b03-4470-9afe-e16716ad8181
+
+
